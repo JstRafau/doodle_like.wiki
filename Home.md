@@ -4,6 +4,7 @@
 ---
 
 Genre: Roguelike.
+
 Graphics: Top down 2D, stylized to look like doodles in a notebook.
 
 ---
