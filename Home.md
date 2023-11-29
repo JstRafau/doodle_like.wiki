@@ -1,5 +1,10 @@
-# Welcome to the doodle_like wiki!
+# DoodleLike
+### 0.1.0
 
 ---
 
-Simple roguelike bullet-hell game.
+Genre: Roguelike.
+Graphics: Top down 2D, stylized to look like doodles in a notebook.
+
+---
+
