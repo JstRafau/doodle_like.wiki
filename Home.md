@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Game Details
+## 2. Gameplay Details
 
 ### Game Loop
 
