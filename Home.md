@@ -21,7 +21,7 @@
 
 Start.
 
-Beggining Cutscene:
+Beggining Cutscene
 
     Player is watching a lecture, then looks down and draws the main menu.
 
