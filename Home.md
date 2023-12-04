@@ -36,15 +36,15 @@ Run:
 
 - Level:
   - Enter a Room:  
-    a. Regular Room:
+    1. Regular Room:
       - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
       - Collect [currencies](https://github.com/JstRafau/doodle_like/wiki/Collectibles#currencies) that may appear.
       - Goto another Room.
-    b. Item Room:
+    2. Item Room:
       - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
       - Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
       - Goto another Room.
-    c. Boss Room:
+    3. Boss Room:
       - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
       - Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
       - Kill the [Boss](https://github.com/JstRafau/doodle_like/wiki/Enemies#bosses).
