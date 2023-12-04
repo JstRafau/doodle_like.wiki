@@ -34,44 +34,26 @@ Main Menu:
 
 Run:
 
-    Level:
-
-       Enter a Room:
-
-           a) Regular Room:
-
-              Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
-
-               Collect [currencies](https://github.com/JstRafau/doodle_like/wiki/Collectibles#currencies) that may appear.
-
-               Goto another Room.
-
-           b) Item Room:
-
-               Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
-
-               Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
-
-               Goto another Room.
-
-           c) Boss Room:
-
-               Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
-
-               Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
-
-               Kill the [Boss](https://github.com/JstRafau/doodle_like/wiki/Enemies#bosses).
-
-               Goto another Level.
-
-        Save the progress and Exit to the Main Menu.
-
-        Die, reset the progress and Exit to the Main Menu.
-
-    Finish by killing The Time.
+- Level:
+  - Enter a Room:  
+    a. Regular Room:
+      - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
+      - Collect [currencies](https://github.com/JstRafau/doodle_like/wiki/Collectibles#currencies) that may appear.
+      - Goto another Room.
+    b. Item Room:
+      - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
+      - Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
+      - Goto another Room.
+    c. Boss Room:
+      - Kill all the [enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies#enemies).
+      - Collect an [Item](https://github.com/JstRafau/doodle_like/wiki/Collectibles#items).
+      - Kill the [Boss](https://github.com/JstRafau/doodle_like/wiki/Enemies#bosses).
+      - Goto another Level.
+  - Save the progress and Exit to the Main Menu.
+  - Die, reset the progress and Exit to the Main Menu.
+- Finish by killing The Time.
 
 Ending Cutscene:
 
-    PLayer looks up, to the view of an empty lecture hall and a night sky behind the window.
-
-    Goto Main Menu.
+- Player looks up, to the view of an empty lecture hall and a night sky behind the window.
+- Goto Main Menu.
