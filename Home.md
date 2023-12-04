@@ -23,13 +23,13 @@ Start.
 
 Beggining Cutscene
 
-.	Player is watching a lecture, then looks down and draws the main menu.
+.    Player is watching a lecture, then looks down and draws the main menu.
 
 Main Menu:
 
-	Start a new run.
+> Start a new run.
 
-	Continue run started earlier.
+> Continue run started earlier.
 
     Edit Settings.
 
