@@ -16,10 +16,9 @@
 
 ---
 
-## 2. Game Loop
+## 2. Game Details
 
-
-Start.
+### Game Loop
 
 Beggining Cutscene
 
@@ -57,3 +56,21 @@ Ending Cutscene:
 
 - Player looks up, to the view of an empty lecture hall and a night sky behind the window.
 - Goto Main Menu.
+
+
+There is a separate page about the [Game map, layout and rooms](https://github.com/JstRafau/doodle_like/wiki/Map).
+
+---
+
+## 3. Playable Characters
+
+Joe (it is a placeholder).
+
+## 4. Collectibles
+
+Items that can be picked up during the Run.
+See more at a [dedicated page about Collectibles](https://github.com/JstRafau/doodle_like/wiki/Collectibles).
+
+## 5. Enemies
+
+Enemies that will face us during the Run, including Bosses, can be found at a [dedicated page about Enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies).
