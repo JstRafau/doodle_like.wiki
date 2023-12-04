@@ -66,11 +66,15 @@ There is a separate page about the [Game map, layout and rooms](https://github.c
 
 Joe (it is a placeholder).
 
+---
+
 ## 4. Collectibles
 
 Items that can be picked up during the Run.
 See more at a [dedicated page about Collectibles](https://github.com/JstRafau/doodle_like/wiki/Collectibles).
 
+---
+ 
 ## 5. Enemies
 
 Enemies that will face us during the Run, including Bosses, can be found at a [dedicated page about Enemies](https://github.com/JstRafau/doodle_like/wiki/Enemies).
