@@ -18,7 +18,6 @@
 
 ## 2. Game Loop
 
-```
 Start.
 Beggining Cutscene:
 ├── Player is watching a lecture, then looks down and draws the main menu.
@@ -49,4 +48,3 @@ Run:
 Ending Cutscene:
 ├── PLayer looks up, to the view of an empty lecture hall and a night sky behind the window.
 └── Goto Main Menu.
-```
